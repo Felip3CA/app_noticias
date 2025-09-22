@@ -14,6 +14,28 @@ st.markdown(
     </style>
     """,
     unsafe_allow_html=True)
+ 
+
+
+
+
+# Botão para habilitar música de fundo
+if st.button("▶️ Tocar música de fundo"):
+    st.markdown(
+        """
+        <audio autoplay loop style="display:none">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" type="audio/mpeg">
+            Seu navegador não suporta o elemento de áudio.
+        </audio>
+        """,
+        unsafe_allow_html=True
+    )
+
+
+
+
+
+
    
 # =========================
 # CONFIGURAÇÃO DO APP
